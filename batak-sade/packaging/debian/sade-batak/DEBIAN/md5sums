@@ -2,7 +2,7 @@ d49ccf16226428753f7b4baebd2e2727  usr/bin/sade-batak
 169a9e584b7aaad42a31a74509255f45  usr/share/applications/sade-batak.desktop
 1bfe4ec3933b266f52a6ace60906295f  usr/share/doc/sade-batak/changelog.Debian.gz
 abcfc98204113466c03bb86fd6353f76  usr/share/icons/hicolor/256x256/apps/sade-batak.png
-d41d8cd98f00b204e9800998ecf8427e  usr/share/sade-batak/game/__init__.py
+8005b72df573ab158e5162e60c6030c6  usr/share/sade-batak/game/__init__.py
 d41d8cd98f00b204e9800998ecf8427e  usr/share/sade-batak/game/computer.py
 d41d8cd98f00b204e9800998ecf8427e  usr/share/sade-batak/game/deck.py
 d41d8cd98f00b204e9800998ecf8427e  usr/share/sade-batak/game/player.py
@@ -11,4 +11,4 @@ d41d8cd98f00b204e9800998ecf8427e  usr/share/sade-batak/game/scoring.py
 d41d8cd98f00b204e9800998ecf8427e  usr/share/sade-batak/interface/__init__.py
 d41d8cd98f00b204e9800998ecf8427e  usr/share/sade-batak/interface/cards.py
 d41d8cd98f00b204e9800998ecf8427e  usr/share/sade-batak/interface/table.py
-7a25927300b9aebf91b16cf21c55e070  usr/share/sade-batak/main.py
+30ab9a605e59c18281750ce42afe25d5  usr/share/sade-batak/main.py

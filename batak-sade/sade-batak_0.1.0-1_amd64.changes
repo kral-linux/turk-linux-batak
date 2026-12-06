@@ -16,11 +16,11 @@ Changes:
  .
    * Initial release of Sade Batak.
 Checksums-Sha1:
- 6558c62c42323bb25c32015e6d03a816975bc59e 22962 sade-batak_0.1.0-1_all.deb
- 0eac48d64711dfed05a044f875708958d406530d 5967 sade-batak_0.1.0-1_amd64.buildinfo
+ c93baf4b29256cd773656266871baef2a2f7cbe6 23838 sade-batak_0.1.0-1_all.deb
+ 8824714bc6f05698d61823ce9d9d0053ce01d430 5967 sade-batak_0.1.0-1_amd64.buildinfo
 Checksums-Sha256:
- 5f77746e3db23525760a206d0640cf686ae49c18009fb6d6ccc3750ca2f34727 22962 sade-batak_0.1.0-1_all.deb
- 26219d4d9564b1dfca026b16005dcafe09eeaade9e8d657555d6249910091da6 5967 sade-batak_0.1.0-1_amd64.buildinfo
+ 5a67f01f719f4f0ea4e688f23b3d383fb2b9fb7f9c25c6546e5ec64669c14cac 23838 sade-batak_0.1.0-1_all.deb
+ e447a6b2b4675228ae97c9a1a9b4a8c3c8a9ab1c3d26db88b9c38475a6faca34 5967 sade-batak_0.1.0-1_amd64.buildinfo
 Files:
- b9b841d5247cec48e077b98c62a41ea6 22962 games optional sade-batak_0.1.0-1_all.deb
- 4e3a0feb57fb41c8f420393ee02ae06e 5967 games optional sade-batak_0.1.0-1_amd64.buildinfo
+ 64f9362306d6c77643a5413b3b0e7530 23838 games optional sade-batak_0.1.0-1_all.deb
+ 9b3a531861ea485875e8fba99c18c428 5967 games optional sade-batak_0.1.0-1_amd64.buildinfo

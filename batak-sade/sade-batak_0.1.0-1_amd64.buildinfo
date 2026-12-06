@@ -4,14 +4,14 @@ Binary: sade-batak
 Architecture: all
 Version: 0.1.0-1
 Checksums-Md5:
- b9b841d5247cec48e077b98c62a41ea6 22962 sade-batak_0.1.0-1_all.deb
+ 64f9362306d6c77643a5413b3b0e7530 23838 sade-batak_0.1.0-1_all.deb
 Checksums-Sha1:
- 6558c62c42323bb25c32015e6d03a816975bc59e 22962 sade-batak_0.1.0-1_all.deb
+ c93baf4b29256cd773656266871baef2a2f7cbe6 23838 sade-batak_0.1.0-1_all.deb
 Checksums-Sha256:
- 5f77746e3db23525760a206d0640cf686ae49c18009fb6d6ccc3750ca2f34727 22962 sade-batak_0.1.0-1_all.deb
+ 5a67f01f719f4f0ea4e688f23b3d383fb2b9fb7f9c25c6546e5ec64669c14cac 23838 sade-batak_0.1.0-1_all.deb
 Build-Origin: Ubuntu
 Build-Architecture: amd64
-Build-Date: Sun, 06 Dec 2026 21:24:52 +0300
+Build-Date: Mon, 07 Dec 2026 01:35:12 +0300
 Build-Tainted-By:
  merged-usr-via-aliased-dirs
  usr-local-has-programs

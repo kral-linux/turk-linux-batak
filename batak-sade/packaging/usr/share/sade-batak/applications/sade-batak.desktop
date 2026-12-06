@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Sade Batak
+Comment=Turkce offline Batak oyunu
+Exec=sade-batak
+Terminal=false
+Categories=Game;CardGame;

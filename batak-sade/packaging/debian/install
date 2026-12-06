@@ -1,0 +1,6 @@
+usr/bin/sade-batak usr/bin/
+../main.py usr/share/sade-batak/
+../game usr/share/sade-batak/
+../interface usr/share/sade-batak/
+usr/share/applications/sade-batak.desktop usr/share/applications/
+usr/share/icons/hicolor/256x256/apps/sade-batak.png usr/share/icons/hicolor/256x256/apps/

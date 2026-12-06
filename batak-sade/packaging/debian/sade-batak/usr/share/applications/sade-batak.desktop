@@ -1,0 +1,13 @@
+
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Sade Batak
+GenericName=İhaleli Batak Oyunu
+Comment=Türkçe çevrimdışı Batak kart oyunu
+Exec=/usr/bin/sade-batak
+Icon=sade-batak
+Terminal=false
+Categories=Game;CardGame;
+StartupNotify=true
+

@@ -1,2 +1,3 @@
 #!/bin/sh
+cd /usr/share/sade-batak
 exec /usr/bin/python3 /usr/share/sade-batak/main.py "$@"
